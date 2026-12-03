@@ -46,9 +46,9 @@ This was mostly a passion project. I've had an old laptop with me for a long tim
 * **Power Saving Measures =>** To reduce electricity output, I've set power-profiles-daemon to power-saver. Then changed the display mode to "External Only" to reduce extra power drain from the laptop's display. As well as configuring an idle timeout on the 1TB HDD to reduce noise and drive wear.
 
 ## Results & Takeaways
-* - Surprisingly, despite using a rather ancient CPU and limited RAM, this setup ran incredibly smooth. It is almost lag-free even after startup! Kodi, Browser, and YouTube all works well with minimum lag. Running videos also
-* - After configuring everything, the laptop felt and ran a lot like usual smart TV. The remote did require getting used to, but the built in complete keyboard, touchpad, and backlight made it comfortable to use. Just make sure to get one with a dongle, because older hardware tend to be quite terrible with Bluetooth, or not even have them at all.
-* - Repurposing the laptop not only cost less, but allowed me to learn new skills along the way, reduce E-Waste, have extra freedom
+* Surprisingly, despite using a rather ancient CPU and limited RAM, this setup ran incredibly smooth. It is almost lag-free even after startup! Kodi, Browser, and YouTube all works well with minimum lag. Running videos also
+* After configuring everything, the laptop felt and ran a lot like usual smart TV. The remote did require getting used to, but the built in complete keyboard, touchpad, and backlight made it comfortable to use. Just make sure to get one with a dongle, because older hardware tend to be quite terrible with Bluetooth, or not even have them at all.
+* Repurposing the laptop not only cost less, but allowed me to learn new skills along the way, reduce E-Waste, have extra freedom
 
 ## Final Note
-* This was 100% worth it. If you have an old laptop, and a little bit of free time, you should try making this setup! It doesn't have to be Debian as well, most distros should work perfectly even with this setup, given they support KDE Plasma and Plasma Bigscreen.
+This was 100% worth it. If you have an old laptop, and a little bit of free time, you should try making this setup! It doesn't have to be Debian as well, most distros should work perfectly even with this setup, given they support KDE Plasma and Plasma Bigscreen.
