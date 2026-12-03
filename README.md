@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/86356877-4f18-4efe-aa4c-e2725a5d6c05
 Laptop Screen Showcase:
 https://github.com/user-attachments/assets/c8d446ce-56c7-4e7f-9467-2f39f86272c6
 
-## Why did I build this? (Background)
+# Why did I build this? (Background)
 This was mostly a passion project. I've had an old laptop with me for a long time, and I just can't afford to get rid of it. There's something about throwing out old hardware that made me really upset. While they can still be used, why not make use of them? And so I strive to look for ways to save old hardware from going into the E-Waste bin so here I am with this project.
 
 So, I looked for ways to repurpose it. I tried making a Home NAS Server with it via OpenMediaVault, but nobody uses it in my house, so I decided to repurpose it into a Smart TV. Not only does it cost far less than buying a TV Box, it also comes with freedom of configuration that you can't get from those. (Extra reason: That I want to be able to watch TV while laying on my bed)
@@ -26,13 +26,13 @@ So, I looked for ways to repurpose it. I tried making a Home NAS Server with it 
 * **Display:** Samsung 32" TV (`UA32EH4003M`, 1366×768 native resolution)
 * **Remote:** Taffware i8 2.4GHz Wireless Mini Keyboard
 
-## Software Stack
+# Software Stack
 * **OS:** Debian Sid
 * **Desktop:** Plasma Bigscreen 6.7.4
 * **Media Center:** Kodi
 * **Extra Clients:** FreeTube/Red, Helium, Vacuumflix, Spotify/Spotifast
 
-## Key System Configurations
+# Key System Configurations
 * **Boot-to-TV Experience:** Configured auto-login directly into the Plasma Bigscreen session, so no keyboard or mouse is needed after power on.
 * **Awake with Lid Close:** Modified `/etc/systemd/logind.conf` (`HandleLidSwitch=ignore`) so the laptop stays awake and runs cleanly with the lid closed.
 * **Audio Routing:** Set HDMI audio output as the default PulseAudio/PipeWire sink on startup.
