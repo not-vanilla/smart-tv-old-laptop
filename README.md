@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/c8d446ce-56c7-4e7f-9467-2f39f86272c6
 ### Full Setup Photo
 <img width="4080" height="3060" alt="image" src="https://github.com/user-attachments/assets/d47b2b63-a861-45a5-b90f-f1deb5454ca3" />
 
-## Why I Built This (Background)
+## Why Did I Build This? (Background)
 This was mostly a passion project. I've had an old laptop with me for a long time, and I just can't afford to get rid of it. There's something about throwing out old hardware that made me really upset. While they can still be used, why not make use of them? And so I strive to look for ways to save old hardware from going into the E-Waste bin so here I am with this project.
 
 So, I looked for ways to repurpose it. I tried making a Home NAS Server with it via OpenMediaVault, but nobody uses it in my house, so I decided to repurpose it into a Smart TV. Not only does it cost far less than buying a TV Box, it also comes with freedom of configuration that you can't get from those. (Extra reason: That I want to be able to watch TV on my bedroom)
@@ -33,7 +33,7 @@ So, I looked for ways to repurpose it. I tried making a Home NAS Server with it 
 * **Remote:** Taffware i8 2.4GHz Wireless Mini Keyboard
 
 ## Software Stack
-* **OS:** [Debian Sid](https://debian.org)
+* **OS:** [Debian Sid](https://debian.org) -> [How to Install Debian Sid](https://www.wikihow.com/Install-Debian-sid)
 * **Desktop Environment:** [KDE Plasma Bigscreen](https://plasma-bigscreen.org) 6.7.4
 * **Media Center:** [Kodi](https://kodi.tv)
 * **Streaming & Web Clients:** [FreeTube](https://freetubeapp.io) / [Red](https://flathub.org/en/apps/com.ktechpit.red), [Helium](https://helium.computer), [Vacuumflix](https://github.com/yasiraj/Vacuumflix), [Spotify](https://spotify.com) / [Spotifast](https://spotifast.rocks)
